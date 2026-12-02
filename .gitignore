@@ -1,0 +1,18 @@
+# Added by dsh-github-autopush
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.p12
+.credentials.yaml
+*.log
+.tmp/
